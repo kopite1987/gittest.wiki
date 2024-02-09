@@ -12,6 +12,7 @@ Hence, a solution that can allow us to modify these individual components of a s
 managing a end-to-end stack. 
 Advantage of Docker:
   - Run each component in a separate container - with its own libraries and Dependencies
+
   - All components run on the same VM and OS, but within their own separate environment. 
 
 Containers are isolated environment that have their own process or services, own network interfaces, mount points. So how is it different than the Virtual machines??
@@ -23,6 +24,9 @@ custom software that differentiate which flavor of linux OS it is.
 
 
 ![container_vs_virtualization](https://github.com/kopite1987/gittest/assets/14879521/e09e7ce6-3644-4ade-819f-57e254067879)
+
+
+                          OPERATING SYSTEM
 
 
 
