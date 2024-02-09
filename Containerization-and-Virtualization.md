@@ -16,17 +16,29 @@ Advantage of Docker:
   - All components run on the same VM and OS, but within their own separate environment. 
 
 Containers are isolated environment that have their own process or services, own network interfaces, mount points. So how is it different than the Virtual machines??
-Docker containers, unlike Virtual machines share the same OS kernel. Before docker we had LXC, LXD, LXCFS etc. Docker utilizes LXC containers. 
+Docker containers, unlike Virtual machines share the same OS kernel. What does that mean?
+
+In virtual machines, we have OS on top of underlying hardware infrastructure, Then we have Hypervisor on top like ESX or any virtualization methodology and then we have Virtual machines on top. Each of these virtual machines have their own OS inside it including its dependencies and then the application in it. 
+This is what it will look like. An OS on top of Hardware, then Hypervisor, then each VM running with its own OS and libraries/Dependencies on top. 
+
+
+![different_os](https://github.com/kopite1987/gittest/assets/14879521/93a59e93-3a00-4ace-b3e9-af5e253b4f36)
+
+
+
+ Before docker we had LXC, LXD, LXCFS etc. Docker utilizes LXC containers. 
 What is Operating System? - OS consists of two things: an OS kernel and a set of software. Kernel interacts with underlying Hardware. So, on different Unix based OS like Fedora, Ubuntu, Suse or centos, OS kernel remains same- which is linux in this case, its the
 Software above the kernel that makes these Operating Systems different. Software may consist of different User interface, Drivers, Compilers, Developer tools. In short, We have common Linux kernel shared across all Operating Systems and within each OS we have
 custom software that differentiate which flavor of linux OS it is. 
+
+To visualize, this is what it Operating System is. Combination of OS kernel and different softwares 
 
 
 
 ![container_vs_virtualization](https://github.com/kopite1987/gittest/assets/14879521/e09e7ce6-3644-4ade-819f-57e254067879)
 
 
-                          OPERATING SYSTEM
+As disucssed above, containers share the underlying OS kernel. 
 
 
 
