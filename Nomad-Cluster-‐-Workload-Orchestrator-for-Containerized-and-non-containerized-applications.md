@@ -23,6 +23,7 @@ Nomad is a little different from both Kubernetes and Docker Swarm in the sense i
 **# Workflow:**
 
 User submits a job to a Nomad Cluster, then Nomad Servers decide whether the job is allowed and where where to place the tasks of the job. This job file contains description of the application that needs to be deployed. Job file can be specified in either HCL ( Hashicorp Configuration Language ) or JSON. 
+
 `job "hello-world {
    datacenters = ["dc1"]
    type = "service"
