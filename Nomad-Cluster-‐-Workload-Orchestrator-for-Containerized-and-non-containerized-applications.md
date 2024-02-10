@@ -24,29 +24,29 @@ Nomad is a little different from both Kubernetes and Docker Swarm in the sense i
 
 User submits a job to a Nomad Cluster, then Nomad Servers decide whether the job is allowed and where where to place the tasks of the job. This job file contains description of the application that needs to be deployed. Job file can be specified in either HCL ( Hashicorp Configuration Language ) or JSON. 
 
-`__job "hello-world __
-   __datacenters = ["dc1"]__
-   __type = "service"__
+`job "hello-world 
+   datacenters = ["dc1"]
+   type = "service"
 
-   __group  "deploy" {__
-      __count = 1__
-      __task "hello-world" {__
-        __driver = "docker"__
-        __config {__
-          __image = "hashicorp/hello-world:latest"__
-        __}__
+   group  "deploy" {
+      count = 1
+      task "hello-world" {
+        driver = "docker"
+        config {
+          image = "hashicorp/hello-world:latest"
+        }
 
-      __resources {__
-        __cpu = 400__
-        __memory = 512__
+      resources {
+        cpu = 400
+        memory = 512
 
-      __network {__
-        __mbits = 10 __
-        __port "http" {__
-          __static = 90__
-        __}__
-       __}__
-     __}__`
+      network {
+        mbits = 10 
+        port "http" {
+          static = 90
+        }
+       }
+     }`
 
 Here, we have a job "hello-world" and saved it to a file named "hello-world.nomad" and within this we have specified a group which is a collection of tasks. We defined one task that uses Docker driver and docker image name within the config. We can specify resources like memory, cpu and networking specs. 
 
