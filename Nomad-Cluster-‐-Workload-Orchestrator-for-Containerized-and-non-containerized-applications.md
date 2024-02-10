@@ -26,7 +26,7 @@ User submits a job to a Nomad Cluster, then Nomad Servers decide whether the job
 
 
 
-      job "hello-world 
+ job "hello-world"
    datacenters = ["dc1"]
    type = "service"
 
@@ -37,7 +37,7 @@ User submits a job to a Nomad Cluster, then Nomad Servers decide whether the job
         config {
           image = "hashicorp/hello-world:latest"
         }
-resources {
+   resources {
         cpu = 400
         memory = 512
 
@@ -48,6 +48,7 @@ resources {
         }
        }
      }
+
 Here, we have a job "hello-world" and saved it to a file named "hello-world.nomad" and within this we have specified a group which is a collection of tasks. We defined one task that uses Docker driver and docker image name within the config. We can specify resources like memory, cpu and networking specs. 
 
 Now that we have a sample job. Lets learn to Deploy and Manage using Nomad. Install nomad by following the link [Install Nomad](https://developer.hashicorp.com/nomad/tutorials/get-started/gs-install)
