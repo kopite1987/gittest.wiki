@@ -7,7 +7,7 @@ You can simply setup cluster of nodes ( for High Availability ) and install orch
 - Application update with minimal downtime 
 - Multi platform support like Docker Containers, VMs (using QEMU), and standalone executable. 
 
-Nomad is an open-source workload orchestrator developed by HashiCorp. Developers simply write a job file and submit to Nomad Server which will take care of scheduling by abstracting the need to handle infrastructure manually.
+Nomad is an open-source workload orchestrator developed by HashiCorp. Developers simply write a job file and submit to Nomad Server which will take care of scheduling by abstracting the need to handle infrastructure manually. Consul is another product developed by HashiCorp, often used alongside Nomad. While Nomad is an orchestration platform for scheduling and managing applications, Consul is a service networking tool used for service discovery, service mesh, and distributed key-value store functionalities.
 
 **# Architecture:**
 Nomad runs in a cluster that involves client-server setup. We can set up a single node cluster that acts as both server and client but this defeats the purpose of why we want to use Nomad orchestrator and hinders the ability to maximize the potential of Nomad Orchestrator. Each Nomad cluster consists of Nomad servers which manage the cluster and Nomad clients onto which workloads are deployed. Ideally you can run nomad cluster in at least 3 or 5 nomad server and schedule workloads to hundreds of Nomad clients. to ensure scaling etc.
