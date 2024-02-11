@@ -43,11 +43,8 @@ PODS can be created using YAML based configuration file. YAML file is used to re
 A pod definition yaml file in kubernetes sample:
 
 `apiVersion:
-
  kind:
-
  metadata:
-
  spec:
 `
 
