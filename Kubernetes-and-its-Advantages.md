@@ -40,13 +40,18 @@ to get pods info run `kubectl get pods`
 
 **# PODS**
 PODS can be created using YAML based configuration file. YAML file is used to represent configuration data (combination of key-values, array/lists or dictionary/map)
-A pod definition yaml file in kubernetes sample:
-
+A pod definition yaml file in kubernetes sample must have these required fields.
 `apiVersion:
  kind:
  metadata:
  spec:
 `
+
+apiVersion - version of k8s apis we will use to create objects. Its a string
+kind - type of objects we are trying to create ( eg. Pod, service, ReplicaSet, Deployment). Its a string 
+metadata - data above the object ( like name, label etc). Its a Dictionary dataset
+spec - is a dictionary. we add property here like containers (name, image) etc.    
+
 
 
 
